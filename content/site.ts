@@ -291,7 +291,7 @@ export const site: Site = {
         mk: "Безбедна и респонзивна официјална владина веб-страница изработена на WordPress платформа. Сум ко-девелопер на страницата и работам на full-stack програмирање, UI/UX дизајн, миграција на податоци и тековно одржување.",
       },
       tags: ["WordPress"],
-      role: { en: "Co-developer", mk: "Ко-девелопер" },
+      role: { en: "Client project", mk: "Проект за клиент" },
       link: "https://strumica.gov.mk/",
       image: "strumica-gov.webp",
       featured: true,
