@@ -204,6 +204,8 @@ export const site: Site = {
       tags: ["nextJS", "graphql", "fullStack"],
       role: { en: "Team project", mk: "Тимски проект" },
       link: "https://pabau.com/",
+      linkLabel: "Website",
+      moreLinks: [{ label: "Web app", url: "https://app.pabau.com/login" }],
       image: "pabau.png",
       featured: true,
     },
