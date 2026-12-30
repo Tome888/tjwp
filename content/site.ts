@@ -72,7 +72,7 @@ export const site: Site = {
     },
     intro: {
       en: "I build web and mobile apps, APIs and back-ends. I've shipped work for clients, worked inside product teams, and I build products of my own. TypeScript is home base, but I pick up whatever a project needs.",
-      mk: "Градам веб и мобилни апликации, API и бекенд. Сум работел за клиенти и во продуктни тимови, а градам и свои производи. Најмногу работам со TypeScript, но брзо учам што и да бара проектот.",
+      mk: "Изработувам веб и мобилни апликации, API и бекенд. Сум работел за клиенти и во развојни тимови, а работам и на свои проекти. Најмногу работам со TypeScript, но брзо учам што и да бара проектот.",
     },
     available: true,
     availability: {
@@ -86,7 +86,7 @@ export const site: Site = {
     paragraphs: [
       {
         en: "Hi, I’m Tome, a Full-Stack Developer with a strong passion for building modern, scalable, and user-focused web applications. I enjoy working across the entire stack — from crafting intuitive and responsive front-end interfaces to designing reliable and efficient back-end systems that power real-world products.",
-        mk: "Здраво, јас сум Томе, Full-Stack девелопер со силна страст за градење модерни, скалабилни и кориснички ориентирани веб апликации. Уживам да работам низ целиот технолошки стек — од креирање интуитивни и респонзивни фронт-енд интерфејси до развој на сигурни и ефикасни бек-енд системи.",
+        mk: "Здраво, јас сум Томе, Full-Stack девелопер со силна страст за изработка на модерни, скалабилни и кориснички ориентирани веб апликации. Уживам да работам низ целиот технолошки стек — од креирање интуитивни и респонзивни фронт-енд интерфејси до развој на сигурни и ефикасни бек-енд системи.",
       },
       {
         en: "I thrive in collaborative, team-oriented environments where ideas are shared openly and challenges are solved together. Working with others motivates me to improve continuously, communicate clearly, and contribute meaningfully to both the technical and creative aspects of a project.",
@@ -98,7 +98,7 @@ export const site: Site = {
       },
       {
         en: "Open to new opportunities and challenges, I’m driven by the goal of building impactful digital solutions and turning ideas into polished, functional products. I’m excited to work on meaningful projects, learn from others, and build cool things that make a difference.",
-        mk: "Отворен сум за нови можности и предизвици, со јасна цел да градам влијателни дигитални решенија и да ги претворам идеите во целосно функционални производи. Сакам да работам на значајни проекти, да учам од другите и да создавам кул работи што оставаат вистински впечаток.",
+        mk: "Отворен сум за нови можности и предизвици, со јасна цел да развивам корисни дигитални решенија и да ги претворам идеите во целосно функционални апликации. Сакам да работам на значајни проекти, да учам од другите и да создавам кул работи што оставаат вистински впечаток.",
       },
     ],
     // Grouped so visitors can scan them. Add or move items freely.
@@ -160,14 +160,14 @@ export const site: Site = {
       title: { en: "Full-time roles", mk: "Редовна работа" },
       text: {
         en: "Comfortable inside an existing team and codebase. Open to the right full-time role.",
-        mk: "Се снаоѓам во постоечки тим и кодна база. Отворен сум за вистинската редовна позиција.",
+        mk: "Лесно се вклопувам во постоечки тим и проект. Отворен сум за вистинската редовна позиција.",
       },
     },
     {
-      title: { en: "My own products", mk: "Мои производи" },
+      title: { en: "My own products", mk: "Мои проекти" },
       text: {
         en: "WaitLess, a QR ordering system for restaurants, in development. Building my own product keeps me thinking about the business, not just the code.",
-        mk: "WaitLess, систем за нарачки со QR-код за ресторани, во развој. Кога градам свој производ, размислувам и за бизнисот, не само за кодот.",
+        mk: "WaitLess, систем за нарачки со QR-код за ресторани, во развој. Кога работам на свој проект, размислувам и за бизнисот, не само за кодот.",
       },
     },
   ],
@@ -195,11 +195,11 @@ export const site: Site = {
       title: { en: "Pabau Software", mk: "Pabau Software" },
       summary: {
         en: "A large-scale production platform used by clinics worldwide.",
-        mk: "Голема продукциска платформа која се користи од клиники ширум светот.",
+        mk: "Голема платформа што ја користат клиники ширум светот.",
       },
       details: {
         en: "This is an enterprise-grade platform used by clinics worldwide to manage appointments, payments, patient communication, and other daily operations. It is built with Next.js on the frontend, GraphQL for data communication, and NestJS on the backend, using modern technologies to ensure scalability, performance, and reliability.",
-        mk: "Ова е платформа од ентерпрајз ниво што ја користат клиники ширум светот за управување со термини, наплата, комуникација со пациенти и други секојдневни оперативни процеси. Платформата е изградена со Next.js за корисничкиот интерфејс, GraphQL за размена на податоци и NestJS за серверската страна, користејќи современи технологии за да се обезбедат скалабилност, високи перформанси и сигурност.",
+        mk: "Ова е голема корпоративна платформа што ја користат клиники ширум светот за управување со термини, наплата, комуникација со пациенти и други секојдневни оперативни процеси. Платформата е изградена со Next.js за корисничкиот интерфејс, GraphQL за размена на податоци и NestJS за серверската страна, користејќи современи технологии за да се обезбедат скалабилност, високи перформанси и сигурност.",
       },
       tags: ["nextJS", "graphql", "fullStack"],
       role: { en: "Team project", mk: "Тимски проект" },
@@ -284,11 +284,11 @@ export const site: Site = {
       },
       summary: {
         en: "Official site for Municipality of Strumica",
-        mk: "Официјален владин веб-портал на Општина Струмица.",
+        mk: "Официјален веб-портал на Општина Струмица.",
       },
       details: {
         en: "A secure, responsive official government website built on WordPress. I'm a co-developer on the site, working on full-stack development, UI/UX design, data migration, and ongoing maintenance.",
-        mk: "Безбедна и респонзивна официјална владина веб-страница изработена на WordPress платформа. Сум ко-девелопер на страницата и работам на full-stack програмирање, UI/UX дизајн, миграција на податоци и тековно одржување.",
+        mk: "Безбедна и респонзивна официјална општинска веб-страница изработена на WordPress платформа. Сум ко-девелопер на страницата и работам на full-stack програмирање, UI/UX дизајн, миграција на податоци и тековно одржување.",
       },
       tags: ["WordPress"],
       role: { en: "Client project", mk: "Проект за клиент" },
@@ -304,7 +304,7 @@ export const site: Site = {
       },
       details: {
         en: "This responsive guitar shop project was built with Next.js and Next API routes, originally using GraphQL for data fetching. Created as a company assignment, it now filters data by passing parameters to the API. After the GraphQL API went down, it was updated to work fully with Next.js. It also provides a language toggle between 3 languages.",
-        mk: "Овој респонзивен проект за продавница за гитари е изработен со Next.js и Next API рути, првично користејќи GraphQL за добивање податоци. Создаден како задача за компанија, сега филтрира податоци преку параметри во API-то. По паѓањето на GraphQL API-то, е ажуриран целосно да работи со Next.js. Исто така поддржува опција за 3 јазици.",
+        mk: "Овој респонзивен проект за продавница за гитари е изработен со Next.js и Next API рути, првично користејќи GraphQL за добивање податоци. Создаден како задача за компанија, сега филтрира податоци преку параметри во API-то. Откако GraphQL API-то престана да работи, проектот е ажуриран целосно да работи со Next.js. Исто така поддржува опција за 3 јазици.",
       },
       tags: ["nextJS", "responsive", "fullStack"],
       role: { en: "Company assignment", mk: "Задача за компанија" },
